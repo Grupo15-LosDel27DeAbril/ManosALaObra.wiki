@@ -19,11 +19,6 @@
 
 ## Publicar donación
 - Una persona o empresa que desee donar algo (donante) completa en la aplicación los datos de la donación a realizar (nombre, categoría, descripción e imagen).
+- El donante establecerá en el mapa de la aplicación la longitud y latitud del lugar elegido para acercar la donación (dirección)
 - El donante confirma los datos de la nueva donación presionando el botón "donar"
 - El donante visualiza la nueva donación cuando vuelve al home de la aplicación.
-
-
-## Establecer dirección de entrega
-- El donante que realiza la donación, deberá establecer una dirección de entrega de dicha donación.
-- El donante establecerá en el mapa de la aplicación la longitud y latitud del lugar elegido para acercar la donación (dirección)
-- El donante deja registrada la dirección en los datos de la donación a entregar.
