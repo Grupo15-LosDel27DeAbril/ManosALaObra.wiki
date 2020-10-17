@@ -6,7 +6,7 @@
 
 ## Publicar donación
 - Una persona o empresa que desee donar algo (donante) completa los datos de la donación y sitúa en en el mapa el lugar elegido para acercar la donación (dirección) sin necesidad de conocer de antemano la longitud y la latitud
-- El donante establecera una fecha limite para tener la donación publicada
+- El donante establecerá una fecha límite para tener la donación publicada
 - La aplicación le muestra un alerta al usuario si deja algún dato sin completar y deshabilitando el botón "donar"
 - El donante visualiza la nueva donación cuando vuelve al home de la aplicación.
 
