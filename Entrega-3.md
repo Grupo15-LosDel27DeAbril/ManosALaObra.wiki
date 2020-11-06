@@ -32,7 +32,7 @@
 - La aplicación le envía un email al solicitante que no es posible acceder a la donación solicitada.
 
 ## Donar
-_ La persona dispone de una lista de las donaciones que va publicando ("mis donaciones").
+- La persona dispone de una lista de las donaciones que va publicando ("mis donaciones").
 - La persona que publica la donación (donante) podrá ver la lista de beneficiarios haciendo clic en "ver estado".
 - El donante elige entre los beneficiarios, el destinatario de la donación. 
 - La aplicación actualizará el home mostrando la donación como finalizada.
