@@ -14,13 +14,13 @@
 - Una persona que desee recibir una de las donaciones publicadas (beneficiario), se postulará haciendo clic en el botón "solicitar donación"
 - La aplicación le indica al beneficiario que la solicitud se hizo correctamente
 - La aplicación mostrará a la donación como pendiente.
-- La aplicación dehabilitará el botón de "solicitar donación" si el usuario logueado la solicito previamente.
+- La aplicación deshabilitará el botón de "solicitar donación" si el usuario logueado la solicito previamente.
 
 ## Enviar Email
 - El/la solicitante de la donación (beneficiario) luego de visualizar las donaciones disponibles, elige solicita una al hacer clic en el botón "solicitar Donación".
 - La aplicación le envía un email a la persona que publico la donación (donante).
 - El donante asigna la donación a un beneficiario haciendo clic en "donar a".
-- La aplicación le envia un email al donante para notificarlo.
+- La aplicación le envía un email al donante para notificarlo.
 
 ## Recibir Email de Solicitud
 - La aplicación le envía al donante un email indicando: donación solicitada, nombre, apellido y email del solicitante.
@@ -32,6 +32,7 @@
 - La aplicación le envía un email al solicitante que no es posible acceder a la donación solicitada.
 
 ## Donar
+_ La persona dispone de una lista de las donaciones que va publicando ("mis donaciones").
 - La persona que publica la donación (donante) podrá ver la lista de beneficiarios haciendo clic en "ver estado".
 - El donante elige entre los beneficiarios, el destinatario de la donación. 
-- La aplicación actualizara el home dejando de mostrando la donación como finalizada.
+- La aplicación actualizará el home mostrando la donación como finalizada.
