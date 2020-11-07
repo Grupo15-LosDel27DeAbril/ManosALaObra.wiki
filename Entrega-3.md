@@ -14,7 +14,7 @@
 - Una persona que desee recibir una de las donaciones publicadas (beneficiario), se postulará haciendo clic en el botón "solicitar donación"
 - La aplicación le indica al beneficiario que la solicitud se hizo correctamente
 - La aplicación mostrará a la donación como pendiente.
-- La aplicación deshabilitará el botón de "solicitar donación" si el usuario logueado la solicito previamente.
+- La aplicación deshabilitará el botón de "solicitar donación" si el usuario logueado la solicitó previamente.
 
 ## Enviar Email
 - El/la solicitante de la donación (beneficiario) luego de visualizar las donaciones disponibles, elige solicita una al hacer clic en el botón "solicitar Donación".
@@ -28,11 +28,16 @@
 ## Recibir Email de Donación
 ### flujo normal: Si resultó electo por el donante.
 - La aplicación le envía un email al solicitante que ha sido beneficiario de la donación.
-### flujo alternativo: No resultó electo / finalizo la donación
+### flujo alternativo: No resultó electo / finalizo la donación 
 - La aplicación le envía un email al solicitante que no es posible acceder a la donación solicitada.
 
-## Donar
-- La persona dispone de una lista de las donaciones que va publicando ("mis donaciones").
-- La persona que publica la donación (donante) podrá ver la lista de beneficiarios haciendo clic en "ver estado".
+## Asignar Donación a solicitante
+- La persona que publica la donación (donante) dispone de una lista de las donaciones que va publicando ("mis donaciones").
+- El donante podrá ver la lista de beneficiarios haciendo clic en "ver solicitantes".
 - El donante elige entre los beneficiarios, el destinatario de la donación. 
 - La aplicación actualizará el home mostrando la donación como finalizada.
+
+## Dar por finalizada la donación
+- La aplicación deshabilita la opción "solicitar donación" de la donación que el donante haya asignado a un beneficiario, impidiendo que la misma pueda seguir siendo solicitada por ningún usuario.
+- el donante (quien concordando fuera de la aplicación ej: por email o por teléfono la fecha y hora de entrega) una vez realizada la entrega de la donación podrá indicar por sistema  que fue entregada haciendo clic en "marcar como entregada"
+- la aplicación actualiza el estado de la donación como "entregada" y lo muestra en el home
