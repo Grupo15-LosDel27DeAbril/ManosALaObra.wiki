@@ -2,7 +2,7 @@
 
 ## Casos de Uso
 
-# ![diagrama](https://github.com/Grupo15-LosDel27DeAbril/ManosALaObra/blob/master/ManosALaObraDoc/CasosDeUso/Caso%20de%20Uso%20%20Entrega%203.png) 
+# ![diagrama](https://github.com/Grupo15-LosDel27DeAbril/ManosALaObra/blob/master/ManosALaObraDoc/CasosDeUso/Caso%20de%20Uso%20%20Entrega%204.png) 
 
 
 ## Solicitar donación
