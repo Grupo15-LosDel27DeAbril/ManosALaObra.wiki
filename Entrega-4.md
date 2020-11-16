@@ -10,7 +10,7 @@
 - el beneficiario podrá indicar el motivo por el cuál solicita dicha donación.
 - La aplicación le indica al beneficiario que la solicitud se hizo correctamente.
 - La aplicación mostrará a la donación como pendiente y deshabilitará el botón de "solicitar donación" si el usuario logueado la solicitó previamente.
-- La aplicación le envía al donante un email indicando: donación solicitada, nombre, apellido y email del solicitante.
+- La aplicación le envía al donante un email indicando: donación solicitada y email del solicitante.
 
 ## Asignar Donación a solicitante
 - La persona que publica la donación (donante) dispone de una lista de las donaciones que va publicando ("mis donaciones").
