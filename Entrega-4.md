@@ -29,3 +29,9 @@
 - Un/a donante o un/a beneficiario/a (usuario) podrá ver las donaciones entregadas haciendo clic en el botón "ver donaciones entregadas".
 - La aplicación mostrará todas las donaciones que se encuentren en estado de "entregada".
 - El usuario solo podrá visualizar imagen, detalles y ubicación de la donación entregada, sin opciones para realizar modificaciones sobre esa donación (solicitar o asignar).
+
+
+## Establecer Ubicación
+- Un/a donante o un/a beneficiario/a (usuario) podrá establecer su ubicación haciendo clic en "establecer ubicación".
+- La aplicación le mostrará un mapa donde podrá buscar y establecer la ubicación deseada.
+- El usuario podrá conocer a que distancia se encuentra del lugar de entrega de las donaciones publicadas. 
