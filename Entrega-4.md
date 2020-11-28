@@ -7,7 +7,7 @@
 
 ## Solicitar Donación
 - Una persona que desee recibir una de las donaciones publicadas (beneficiario), se postulará haciendo clic en el botón "solicitar donación"
-- El beneficiario podrá indicar el motivo por el cuál solicita dicha donación.
+- El beneficiario podrá indicar el motivo por el cual solicita dicha donación.
 - La aplicación le indica al beneficiario que la solicitud se hizo correctamente.
 - La aplicación mostrará a la donación como pendiente y deshabilitará el botón de "solicitar donación" si el usuario logueado la solicitó previamente.
 - La aplicación le envía al donante un email indicando: donación solicitada y email del solicitante.
